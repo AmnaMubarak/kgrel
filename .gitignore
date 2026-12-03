@@ -13,6 +13,22 @@ data/results/
 !data/sample/
 !data/sample/*.jsonl
 
+# The frozen Phase 3 N=300 runs + scored summaries are also checked in,
+# so reviewers can reproduce every Chapter 6 (RQ1) number without
+# re-paying the ~45 min of Groq API time. Pilot runs and any other
+# experimental outputs stay gitignored.
+!data/runs/
+!data/runs/gpt-oss-120b/
+!data/runs/gpt-oss-20b/
+!data/runs/qwen3-27b/
+!data/runs/*/core.jsonl
+!data/runs/*/core_test.jsonl
+!data/runs/README.md
+
+!data/results/
+!data/results/core_per_triple.csv
+!data/results/core_summary.json
+
 # --- Python ---
 __pycache__/
 *.pyc
