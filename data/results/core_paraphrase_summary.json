@@ -1,0 +1,20 @@
+{
+  "gpt-oss-120b": {
+    "n_triples": 96,
+    "mean_instability": 0.222,
+    "triples_always_reproduced": 59,
+    "triples_never_reproduced": 7
+  },
+  "qwen3-27b": {
+    "n_triples": 103,
+    "mean_instability": 0.249,
+    "triples_always_reproduced": 60,
+    "triples_never_reproduced": 10
+  },
+  "gpt-oss-20b": {
+    "n_triples": 66,
+    "mean_instability": 0.283,
+    "triples_always_reproduced": 36,
+    "triples_never_reproduced": 10
+  }
+}

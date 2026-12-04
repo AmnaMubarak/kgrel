@@ -59,3 +59,18 @@ annotation/kappa_report.json
 data/annotation/*_annotator_*.csv
 data/annotation/*_kappa_report.json
 data/annotation/*_HOW_TO_ANNOTATE.md
+
+# Phase 4 paraphrase outputs
+!data/runs/*/core_para_v0.jsonl
+!data/runs/*/core_para_v1.jsonl
+!data/runs/*/core_para_v2.jsonl
+!data/results/core_paraphrase_per_triple.csv
+!data/results/core_paraphrase_summary.json
+
+# Phase 4 run logs (reproducible, not research artifacts)
+data/phase4.log
+data/phase4.err
+data/phase4_run*.log
+
+# Phase 4 paraphrase variants ARE a research artifact (unignore)
+!data/sample/paraphrase_variants.jsonl

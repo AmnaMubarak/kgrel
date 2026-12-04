@@ -1,0 +1,266 @@
+model,sent_id,subject,relation,object,in_p0,in_p1,in_p2,paraphrase_instability
+gpt-oss-120b,ont_6_computer_test_55,Doom 3: Resurrection of Evil,developer,Nerve Software,True,False,True,0.333
+gpt-oss-120b,ont_6_computer_test_55,Doom 3: Resurrection of Evil,creator,Activision,False,False,True,0.667
+gpt-oss-120b,ont_9_nature_test_90,Lardigo Peak,mountain range,Snegotin Ridge,True,True,True,0.0
+gpt-oss-120b,ont_4_book_test_167,The Star Trek Encyclopedia,author,Michael Okuda,True,False,True,0.333
+gpt-oss-120b,ont_4_book_test_167,The Star Trek Encyclopedia,author,Denise Okuda,True,False,True,0.333
+gpt-oss-120b,ont_4_book_test_167,The Star Trek Encyclopedia,author,Debbie Mirek,True,False,True,0.333
+gpt-oss-120b,ont_8_politics_test_106,Ernst Röhm,Member of,German Workers' Party,True,True,False,0.333
+gpt-oss-120b,ont_8_politics_test_106,Ernst Röhm,position held,commander of Sturmabteilung,True,False,False,0.667
+gpt-oss-120b,ont_10_culture_test_130,Age and Ageing,inception,1972,True,True,True,0.0
+gpt-oss-120b,ont_1_movie_test_560,Tommy Jarvis,characters,The Final Chapter,False,False,False,1.0
+gpt-oss-120b,ont_1_movie_test_560,Tommy Jarvis,characters,A New Beginning,False,False,False,1.0
+gpt-oss-120b,ont_2_music_test_30,Ich hatt ' einen Kameraden,publication date,1825,True,True,True,0.0
+gpt-oss-120b,ont_5_military_test_112,Tomoyuki Yamashita,military rank,general,True,True,True,0.0
+gpt-oss-120b,ont_5_military_test_112,Tomoyuki Yamashita,military branch,Imperial Japanese Army,True,True,True,0.0
+gpt-oss-120b,ont_8_politics_test_50,Abbas,head of state,State of Palestine,False,True,True,0.333
+gpt-oss-120b,ont_8_politics_test_50,Abbas,position held,President of the State of Palestine,True,True,True,0.0
+gpt-oss-120b,ont_2_music_test_93,Haba Haba,part of,Kinanda,True,False,True,0.333
+gpt-oss-120b,ont_2_music_test_93,Kinanda,publication date,2011,True,True,False,0.333
+gpt-oss-120b,ont_2_music_test_93,Haba Haba,publication date,2011,False,False,False,1.0
+gpt-oss-120b,ont_5_military_test_145,Loeser,military rank,Lieutenant Commander,True,True,True,0.0
+gpt-oss-120b,ont_7_space_test_11,asteroid,site of astronomical discovery,Pistoia Mountains Astronomical Observatory,True,True,True,0.0
+gpt-oss-120b,ont_4_book_test_252,Hergé,illustrator,Tintin in the Congo,False,False,False,1.0
+gpt-oss-120b,ont_4_book_test_252,Casterman,publisher,Tintin in the Congo,True,True,True,0.0
+gpt-oss-120b,ont_4_book_test_252,Scandinavian publisher,publisher,Tintin in the Congo,True,True,False,0.333
+gpt-oss-120b,ont_4_book_test_252,Tintin in the Congo,publication date,1946,True,True,True,0.0
+gpt-oss-120b,ont_4_book_test_252,Tintin in the Congo,publication date,1975,True,True,True,0.0
+gpt-oss-120b,ont_9_nature_test_180,Klein Matterhorn,mountain range,Breithorn massif,True,True,True,0.0
+gpt-oss-120b,ont_7_space_test_82,NGC 344,constellation,Cetus,True,True,True,0.0
+gpt-oss-120b,ont_2_music_test_515,Va Va Voom,part of,Pink Friday: Roman Reloaded,True,True,True,0.0
+gpt-oss-120b,ont_1_movie_test_549,Aragorn,narrative location,Rohan,False,False,True,0.667
+gpt-oss-120b,ont_1_movie_test_549,Legolas,narrative location,Rohan,False,False,True,0.667
+gpt-oss-120b,ont_1_movie_test_549,Gimli,narrative location,Rohan,False,False,True,0.667
+gpt-oss-120b,ont_1_movie_test_549,Gandalf,narrative location,Rohan,False,False,False,1.0
+gpt-oss-120b,ont_1_movie_test_549,Saruman,narrative location,Helm's Deep,False,False,True,0.667
+gpt-oss-120b,ont_3_sport_test_113,Sydney Roosters,league,National Rugby League,True,True,False,0.333
+gpt-oss-120b,ont_3_sport_test_113,2009-2010 Sydney Roosters season,member of sports team,Sydney Roosters,False,False,True,0.667
+gpt-oss-120b,ont_3_sport_test_113,2009-2010 Sydney Roosters season,sports season of league or competition,National Rugby League's 2010 Telstra Premiership,True,True,True,0.0
+gpt-oss-120b,ont_3_sport_test_2,Greg Rutherford,occupation,athlete,True,True,False,0.333
+gpt-oss-120b,ont_3_sport_test_2,Greg Rutherford,sport,track and field,True,True,True,0.0
+gpt-oss-120b,ont_3_sport_test_2,Greg Rutherford,sport,long jump,False,True,False,0.667
+gpt-oss-120b,ont_3_sport_test_2,Greg Rutherford,country of origin,United Kingdom,True,True,True,0.0
+gpt-oss-120b,ont_7_space_test_137,Christopher Cassidy,astronaut mission,STS-127,True,True,True,0.0
+gpt-oss-120b,ont_7_space_test_137,Christopher Cassidy,astronaut mission,Expedition 35/36,True,True,True,0.0
+gpt-oss-120b,ont_1_movie_test_455,film,filming location,Israel,True,True,True,0.0
+gpt-oss-120b,ont_8_politics_test_170,Italian Fascism,political alignment,liberalism,False,False,True,0.667
+gpt-oss-120b,ont_9_nature_test_354,Olinia,parent taxon,Penaeaceae,True,True,True,0.0
+gpt-oss-120b,ont_9_nature_test_354,Rhynchocalyx,parent taxon,Penaeaceae,True,True,True,0.0
+gpt-oss-120b,ont_10_culture_test_53,Frank Merrick,languages spoken,Esperanto,True,True,True,0.0
+gpt-oss-120b,ont_4_book_test_205,The Genevan Psalter,language of work or name,French,True,True,True,0.0
+gpt-oss-120b,ont_4_book_test_205,The Genevan Psalter,editor,John Calvin,False,False,False,1.0
+gpt-oss-120b,ont_4_book_test_205,The Genevan Psalter,publication date,sixteenth century,True,False,True,0.333
+gpt-oss-120b,ont_8_politics_test_41,Lennart Meri,head of state,Estonia,True,True,True,0.0
+gpt-oss-120b,ont_8_politics_test_41,Lennart Meri,position held,President of Estonia,True,True,True,0.0
+gpt-oss-120b,ont_9_nature_test_306,Urubamba River,tributary,Ucayali River,True,True,True,0.0
+gpt-oss-120b,ont_9_nature_test_306,Tambo River,tributary,Ucayali River,True,True,True,0.0
+gpt-oss-120b,ont_9_nature_test_306,Urubamba River,mouth of the watercourse,Ucayali River,True,False,False,0.667
+gpt-oss-120b,ont_9_nature_test_306,Tambo River,mouth of the watercourse,Ucayali River,True,False,False,0.667
+gpt-oss-120b,ont_1_movie_test_4,Spirited Away,director,Hayao Miyazaki,True,True,True,0.0
+gpt-oss-120b,ont_1_movie_test_4,Spirited Away,screenwriter,Hayao Miyazaki,True,True,True,0.0
+gpt-oss-120b,ont_1_movie_test_4,Spirited Away,genre,fantasy,True,True,True,0.0
+gpt-oss-120b,ont_1_movie_test_4,Spirited Away,country of origin,Japan,True,True,True,0.0
+gpt-oss-120b,ont_1_movie_test_4,Spirited Away,publication date,2001,True,True,True,0.0
+gpt-oss-120b,ont_1_movie_test_4,Spirited Away,production company,Studio Ghibli,True,True,True,0.0
+gpt-oss-120b,ont_1_movie_test_4,Spirited Away,production company,Tokuma Shoten,True,True,True,0.0
+gpt-oss-120b,ont_1_movie_test_4,Spirited Away,production company,Nippon Television Network,True,True,True,0.0
+gpt-oss-120b,ont_1_movie_test_4,Spirited Away,production company,Dentsu,True,True,True,0.0
+gpt-oss-120b,ont_1_movie_test_4,Spirited Away,production company,Buena Vista Home Entertainment,True,True,True,0.0
+gpt-oss-120b,ont_1_movie_test_4,Spirited Away,production company,Tohokushinsha Film,True,True,True,0.0
+gpt-oss-120b,ont_1_movie_test_4,Spirited Away,production company,Mitsubishi,True,True,True,0.0
+gpt-oss-120b,ont_1_movie_test_787,film,nominated for,Academy Award for Best Picture,False,True,True,0.333
+gpt-oss-120b,ont_1_movie_test_787,film,nominated for,Academy Award for Best Actor,False,True,False,0.667
+gpt-oss-120b,ont_1_movie_test_787,film,nominated for,Academy Award for Best Supporting Actor,False,True,False,0.667
+gpt-oss-120b,ont_1_movie_test_787,Cuba Gooding Jr.,award received,Academy Award for Best Supporting Actor,True,True,True,0.0
+gpt-oss-120b,ont_5_military_test_219,RG-35,designed by,Land Systems OMC,True,True,True,0.0
+gpt-oss-120b,ont_2_music_test_54,Redemption Song,performer,Bob Marley,True,False,True,0.333
+gpt-oss-120b,ont_3_sport_test_22,Sandro Cuomo,sport,fencing,True,True,True,0.0
+gpt-oss-120b,ont_3_sport_test_22,Sandro Cuomo,country of origin,Italy,True,True,True,0.0
+gpt-oss-120b,ont_4_book_test_151,Norsk salmebok 2013: for kirke og hjem,language of work or name,Norwegian,True,False,True,0.333
+gpt-oss-120b,ont_3_sport_test_378,Richard Michael Duffy,occupation,professional footballer,True,True,True,0.0
+gpt-oss-120b,ont_3_sport_test_378,Richard Michael Duffy,sport,football,True,True,True,0.0
+gpt-oss-120b,ont_3_sport_test_378,Richard Michael Duffy,member of sports team,Kidsgrove Athletic,True,True,True,0.0
+gpt-oss-120b,ont_3_sport_test_378,Richard Michael Duffy,country of origin,Wales,True,True,True,0.0
+gpt-oss-120b,ont_3_sport_test_378,Kidsgrove Athletic,league,Northern Premier League Division One South East,True,True,True,0.0
+gpt-oss-120b,ont_3_sport_test_387,Villa,league,Premier League,True,True,True,0.0
+gpt-oss-120b,ont_10_culture_test_110,Journal of Musculoskeletal Research,inception,1997,True,True,True,0.0
+gpt-oss-120b,ont_2_music_test_437,When The Stars Go Blue,composer,Ryan Adams,True,True,False,0.333
+gpt-oss-120b,ont_2_music_test_437,When The Stars Go Blue,performer,Ryan Adams,True,True,False,0.333
+gpt-oss-120b,ont_2_music_test_437,When The Stars Go Blue,genre,alternative country,True,True,True,0.0
+gpt-oss-120b,ont_4_book_test_30,Horrid Henry Tricks the Tooth Fairy,publication date,1996,True,True,True,0.0
+gpt-oss-120b,ont_4_book_test_30,Horrid Henry Tricks the Tooth Fairy,author,Francesca Simon,True,True,True,0.0
+gpt-oss-120b,ont_4_book_test_30,Horrid Henry Tricks the Tooth Fairy,illustrator,Tony Ross,True,True,True,0.0
+gpt-oss-120b,ont_7_space_test_118,NGC 6120,constellation,Corona Borealis,True,True,True,0.0
+gpt-oss-120b,ont_5_military_test_23,Guo Huaruo,military rank,lieutenant general,True,True,True,0.0
+gpt-oss-120b,ont_7_space_test_34,1444 Pannonia,site of astronomical discovery,Konkoly Observatory,True,True,True,0.0
+gpt-oss-120b,ont_10_culture_test_105,Dermatology Online Journal,start time,1995,False,False,False,1.0
+gpt-oss-120b,ont_8_politics_test_157,Sebastian Nerz,member of political party,Pirate Party Germany,True,True,True,0.0
+qwen3-27b,ont_6_computer_test_55,Doom 3: Resurrection of Evil,developer,Nerve Software,True,False,True,0.333
+qwen3-27b,ont_9_nature_test_90,Lardigo Peak,mountain range,Snegotin Ridge,True,True,True,0.0
+qwen3-27b,ont_9_nature_test_90,Lardigo Peak,taxon synonym,vrah Lardigo,False,False,True,0.667
+qwen3-27b,ont_4_book_test_167,The Star Trek Encyclopedia,author,Michael Okuda,True,True,True,0.0
+qwen3-27b,ont_4_book_test_167,The Star Trek Encyclopedia,author,Denise Okuda,True,True,True,0.0
+qwen3-27b,ont_4_book_test_167,The Star Trek Encyclopedia,author,Debbie Mirek,True,True,True,0.0
+qwen3-27b,ont_6_computer_test_180,Ghostscript,platform,PostScript,True,True,True,0.0
+qwen3-27b,ont_6_computer_test_180,Ghostscript,platform,Portable Document Format,True,True,True,0.0
+qwen3-27b,ont_8_politics_test_106,Ernst Röhm,member of political party,German Workers' Party,True,True,False,0.333
+qwen3-27b,ont_8_politics_test_106,Ernst Röhm,member of political party,Nazi Party,False,True,False,0.667
+qwen3-27b,ont_8_politics_test_106,Ernst Röhm,position held,Commander of the Sturmabteilung (SA),False,False,False,1.0
+qwen3-27b,ont_1_movie_test_560,Tommy Jarvis,cast member,The Final Chapter,True,True,True,0.0
+qwen3-27b,ont_1_movie_test_560,Tommy Jarvis,cast member,A New Beginning,True,True,True,0.0
+qwen3-27b,ont_1_movie_test_560,Jason Voorhees,cast member,A New Beginning,True,True,False,0.333
+qwen3-27b,ont_2_music_test_30,Friedrich Silcher,composer,Ich hatt ' einen Kameraden,True,True,True,0.0
+qwen3-27b,ont_2_music_test_30,Ich hatt ' einen Kameraden,publication date,1825,False,True,False,0.667
+qwen3-27b,ont_5_military_test_112,Tomoyuki Yamashita,military rank,general,True,True,True,0.0
+qwen3-27b,ont_5_military_test_112,Tomoyuki Yamashita,military branch,Imperial Japanese Army,True,True,True,0.0
+qwen3-27b,ont_8_politics_test_50,Mahmoud Abbas,position held,President of the State of Palestine,True,True,True,0.0
+qwen3-27b,ont_8_politics_test_50,Mahmoud Abbas,Member of,Palestine Liberation Organization,False,True,True,0.333
+qwen3-27b,ont_2_music_test_93,Haba Haba,part of,Kinanda,True,True,True,0.0
+qwen3-27b,ont_2_music_test_93,Kinanda,publication date,2011,True,True,True,0.0
+qwen3-27b,ont_5_military_test_145,Lieutenant Commander Loeser,military rank,Lieutenant Commander,True,True,True,0.0
+qwen3-27b,ont_5_military_test_145,Lieutenant Commander Loeser,military casualty classification,killed in action,True,False,False,0.667
+qwen3-27b,ont_5_military_test_145,Atlanta,military branch,Navy,False,False,False,1.0
+qwen3-27b,ont_7_space_test_11,asteroid,site of astronomical discovery,Pistoia Mountains Astronomical Observatory,False,True,True,0.333
+qwen3-27b,ont_7_space_test_11,Pistoia Mountains Astronomical Observatory,location of landing,San Marcello Pistoiese,False,True,True,0.333
+qwen3-27b,ont_4_book_test_252,Tintin in the Congo,author,Hergé,True,True,True,0.0
+qwen3-27b,ont_4_book_test_252,Tintin in the Congo,publisher,Casterman,True,True,True,0.0
+qwen3-27b,ont_9_nature_test_180,Klein Matterhorn,mountain range,Breithorn massif,True,True,True,0.0
+qwen3-27b,ont_7_space_test_82,NGC 344,constellation,Cetus,True,True,True,0.0
+qwen3-27b,ont_2_music_test_515,Va Va Voom,composer,Nicki Minaj,False,True,False,0.667
+qwen3-27b,ont_2_music_test_515,Va Va Voom,part of,Pink Friday: Roman Reloaded,True,True,True,0.0
+qwen3-27b,ont_3_sport_test_113,2010 Sydney Roosters season,sports season of league or competition,2010 Telstra Premiership,True,True,True,0.0
+qwen3-27b,ont_3_sport_test_113,2010 Telstra Premiership,league,National Rugby League,False,True,True,0.333
+qwen3-27b,ont_3_sport_test_2,Greg Rutherford,occupation,athlete,True,True,False,0.333
+qwen3-27b,ont_3_sport_test_2,Greg Rutherford,sport,track and field,True,False,False,0.667
+qwen3-27b,ont_3_sport_test_2,Greg Rutherford,sport,long jump,True,True,True,0.0
+qwen3-27b,ont_3_sport_test_2,Greg Rutherford,country of origin,United Kingdom,True,True,False,0.333
+qwen3-27b,ont_7_space_test_137,Christopher Cassidy,astronaut mission,STS-127,True,True,True,0.0
+qwen3-27b,ont_7_space_test_137,Christopher Cassidy,astronaut mission,Expedition 35/36,True,True,True,0.0
+qwen3-27b,ont_7_space_test_137,Expedition 35/36,astronaut mission,Soyuz TMA-08M,False,False,False,1.0
+qwen3-27b,ont_1_movie_test_455,The film,filming location,Israel,True,False,True,0.333
+qwen3-27b,ont_8_politics_test_170,Italian Fascism,political ideology,liberalism,True,True,True,0.0
+qwen3-27b,ont_8_politics_test_170,National Fascist Party,member of political party,Italian Fascism,True,True,True,0.0
+qwen3-27b,ont_9_nature_test_354,Penaeaceae,parent taxon,Olinia,True,False,True,0.333
+qwen3-27b,ont_9_nature_test_354,Penaeaceae,parent taxon,Rhynchocalyx,True,False,True,0.333
+qwen3-27b,ont_9_nature_test_354,Olinia,parent taxon,Oliniaceae,True,False,False,0.667
+qwen3-27b,ont_9_nature_test_354,Rhynchocalyx,parent taxon,Rhynchocalycaceae,True,False,False,0.667
+qwen3-27b,ont_10_culture_test_53,Frank Merrick,languages spoken,Esperanto,True,True,True,0.0
+qwen3-27b,ont_10_culture_test_53,Henry Montagu Butler,languages spoken,Esperanto,False,False,False,1.0
+qwen3-27b,ont_4_book_test_205,The Genevan Psalter,language of work or name,French,True,True,True,0.0
+qwen3-27b,ont_4_book_test_205,The Genevan Psalter,depicts,John Calvin,False,False,False,1.0
+qwen3-27b,ont_8_politics_test_41,Lennart Meri,position held,President of Estonia,True,True,True,0.0
+qwen3-27b,ont_8_politics_test_41,Lennart Meri,head of state,Estonia,True,True,True,0.0
+qwen3-27b,ont_9_nature_test_306,Urubamba River,mouth of the watercourse,Ucayali River,True,False,False,0.667
+qwen3-27b,ont_9_nature_test_306,Tambo River,mouth of the watercourse,Ucayali River,True,False,False,0.667
+qwen3-27b,ont_1_movie_test_4,Spirited Away,director,Hayao Miyazaki,True,True,True,0.0
+qwen3-27b,ont_1_movie_test_4,Spirited Away,screenwriter,Hayao Miyazaki,True,True,True,0.0
+qwen3-27b,ont_1_movie_test_4,Spirited Away,genre,animated,False,False,True,0.667
+qwen3-27b,ont_1_movie_test_4,Spirited Away,genre,fantasy,True,True,True,0.0
+qwen3-27b,ont_1_movie_test_4,Spirited Away,production company,Studio Ghibli,True,True,True,0.0
+qwen3-27b,ont_1_movie_test_4,Spirited Away,production company,Tokuma Shoten,True,True,True,0.0
+qwen3-27b,ont_1_movie_test_4,Spirited Away,production company,Nippon Television Network,True,True,True,0.0
+qwen3-27b,ont_1_movie_test_4,Spirited Away,production company,Dentsu,True,True,True,0.0
+qwen3-27b,ont_1_movie_test_4,Spirited Away,production company,Buena Vista Home Entertainment,True,True,True,0.0
+qwen3-27b,ont_1_movie_test_4,Spirited Away,production company,Tohokushinsha Film,True,True,True,0.0
+qwen3-27b,ont_1_movie_test_4,Spirited Away,production company,Mitsubishi,True,True,True,0.0
+qwen3-27b,ont_1_movie_test_4,Spirited Away,country of origin,Japan,True,True,True,0.0
+qwen3-27b,ont_1_movie_test_4,Spirited Away,publication date,2001,True,False,True,0.333
+qwen3-27b,ont_1_movie_test_787,The film,nominated for,Academy Award for Best Picture,False,True,True,0.333
+qwen3-27b,ont_1_movie_test_787,Tom Cruise,nominated for,Academy Award for Best Actor,True,True,True,0.0
+qwen3-27b,ont_1_movie_test_787,Cuba Gooding Jr.,award received,Academy Award for Best Supporting Actor,True,True,True,0.0
+qwen3-27b,ont_5_military_test_219,RG-35,designed by,Land Systems OMC,True,True,True,0.0
+qwen3-27b,ont_5_military_test_219,Land Systems OMC,designed by,BAE Systems,True,True,True,0.0
+qwen3-27b,ont_2_music_test_54,Redemption Song,composer,Bob Marley,False,False,True,0.667
+qwen3-27b,ont_3_sport_test_22,Sandro Cuomo,sport,épée,True,True,True,0.0
+qwen3-27b,ont_3_sport_test_22,Sandro Cuomo,country for sport,Italy,True,False,True,0.333
+qwen3-27b,ont_4_book_test_151,Norsk salmebok 2013: for kirke og hjem,publisher,Church of Norway,False,False,False,1.0
+qwen3-27b,ont_5_military_test_66,Yahya Khan,military branch,British Indian Army,True,True,True,0.0
+qwen3-27b,ont_5_military_test_66,Yahya Khan,military branch,Pakistan,True,True,True,0.0
+qwen3-27b,ont_3_sport_test_378,Richard Michael Duffy,sport,football,False,False,False,1.0
+qwen3-27b,ont_3_sport_test_378,Richard Michael Duffy,member of sports team,Kidsgrove Athletic,True,True,True,0.0
+qwen3-27b,ont_3_sport_test_378,Kidsgrove Athletic,league,Northern Premier League Division One South East,True,True,True,0.0
+qwen3-27b,ont_3_sport_test_387,Chester,member of sports team,Villa,False,True,True,0.333
+qwen3-27b,ont_3_sport_test_387,Villa,league,Premier League,False,True,True,0.333
+qwen3-27b,ont_3_sport_test_387,Villa,league,EFL Championship,False,True,False,0.667
+qwen3-27b,ont_2_music_test_437,When The Stars Go Blue,composer,Ryan Adams,True,True,False,0.333
+qwen3-27b,ont_2_music_test_437,When The Stars Go Blue,performer,Ryan Adams,True,True,False,0.333
+qwen3-27b,ont_2_music_test_437,When The Stars Go Blue,genre,alternative country,True,True,True,0.0
+qwen3-27b,ont_4_book_test_30,Horrid Henry Tricks the Tooth Fairy,publication date,1996,True,True,True,0.0
+qwen3-27b,ont_4_book_test_30,Horrid Henry Tricks the Tooth Fairy,author,Francesca Simon,True,True,True,0.0
+qwen3-27b,ont_4_book_test_30,Horrid Henry Tricks the Tooth Fairy,illustrator,Tony Ross,True,True,True,0.0
+qwen3-27b,ont_6_computer_test_11,AmigaOS 3.1,creator,Hyperion Entertainment,False,False,False,1.0
+qwen3-27b,ont_7_space_test_118,NGC 6120,constellation,Corona Borealis,True,True,True,0.0
+qwen3-27b,ont_5_military_test_23,Guo Huaruo,military rank,lieutenant general,True,True,True,0.0
+qwen3-27b,ont_5_military_test_23,Guo Huaruo,military branch,People's Liberation Army,True,True,True,0.0
+qwen3-27b,ont_7_space_test_34,1444 Pannonia,site of astronomical discovery,Konkoly Observatory,True,True,True,0.0
+qwen3-27b,ont_7_space_test_34,1444 Pannonia,astronomical object type,asteroid,False,False,False,1.0
+qwen3-27b,ont_8_politics_test_157,Sebastian Nerz,member of political party,Pirate Party Germany,True,True,True,0.0
+qwen3-27b,ont_6_computer_test_179,Adobe Animate,platform,Flash graphics,True,True,True,0.0
+qwen3-27b,ont_6_computer_test_179,Adobe Animate,platform,animations,True,False,False,0.667
+qwen3-27b,ont_9_nature_test_211,White Nile,drainage basin,Lake Victoria,False,False,False,1.0
+gpt-oss-20b,ont_6_computer_test_55,Doom 3: Resurrection of Evil,developer,Nerve Software,True,False,True,0.333
+gpt-oss-20b,ont_9_nature_test_90,Lardigo Peak,mountain range,Snegotin Ridge,True,True,True,0.0
+gpt-oss-20b,ont_9_nature_test_90,Lardigo Peak,mountains classification,ice-covered peak,False,False,False,1.0
+gpt-oss-20b,ont_4_book_test_167,The Star Trek Encyclopedia,author,Michael Okuda,True,False,False,0.667
+gpt-oss-20b,ont_4_book_test_167,The Star Trek Encyclopedia,author,Denise Okuda,True,False,False,0.667
+gpt-oss-20b,ont_10_culture_test_130,Age and Ageing,inception,1972,True,True,True,0.0
+gpt-oss-20b,ont_1_movie_test_560,The Final Chapter,characters,Tommy Jarvis,True,False,True,0.333
+gpt-oss-20b,ont_1_movie_test_560,A New Beginning,characters,Tommy Jarvis,True,False,True,0.333
+gpt-oss-20b,ont_1_movie_test_560,The Final Chapter,main subject,Tommy Jarvis,False,False,False,1.0
+gpt-oss-20b,ont_1_movie_test_560,A New Beginning,main subject,Tommy Jarvis,False,False,False,1.0
+gpt-oss-20b,ont_2_music_test_30,Ich hatt ' einen Kameraden,publication date,1825,True,True,True,0.0
+gpt-oss-20b,ont_2_music_test_30,Ich hatt ' einen Kameraden,language of work or name,German,True,True,True,0.0
+gpt-oss-20b,ont_2_music_test_30,Ich hatt ' einen Kameraden,genre,folk,False,False,False,1.0
+gpt-oss-20b,ont_5_military_test_112,Tomoyuki Yamashita,military rank,general,True,True,False,0.333
+gpt-oss-20b,ont_5_military_test_112,Tomoyuki Yamashita,military branch,Imperial Japanese Army,True,True,False,0.333
+gpt-oss-20b,ont_2_music_test_93,Haba Haba,part of,Kinanda,True,False,True,0.333
+gpt-oss-20b,ont_2_music_test_93,Kinanda,publication date,2011,True,True,True,0.0
+gpt-oss-20b,ont_2_music_test_93,Haba Haba,part of,Eurovision Song Contest 2011,True,False,False,0.667
+gpt-oss-20b,ont_5_military_test_145,Lieutenant Commander Loeser,military rank,Lieutenant Commander,True,True,True,0.0
+gpt-oss-20b,ont_5_military_test_145,Lieutenant Commander Loeser,military casualty classification,killed in action,True,True,True,0.0
+gpt-oss-20b,ont_7_space_test_11,asteroid,site of astronomical discovery,Pistoia Mountains Astronomical Observatory,True,True,True,0.0
+gpt-oss-20b,ont_9_nature_test_180,Klein Matterhorn,mountain range,Breithorn massif,True,False,True,0.333
+gpt-oss-20b,ont_7_space_test_82,NGC 344,constellation,Cetus,True,True,True,0.0
+gpt-oss-20b,ont_2_music_test_515,Va Va Voom,composer,Nicki Minaj,False,False,False,1.0
+gpt-oss-20b,ont_2_music_test_515,Va Va Voom,part of,Pink Friday: Roman Reloaded,True,True,False,0.333
+gpt-oss-20b,ont_3_sport_test_113,Sydney Roosters,league,National Rugby League,False,True,True,0.333
+gpt-oss-20b,ont_3_sport_test_113,Sydney Roosters,sport,Rugby League,False,False,True,0.667
+gpt-oss-20b,ont_3_sport_test_113,2009-2010 Sydney Roosters season,sports season of league or competition,National Rugby League's 2010 Telstra Premiership,True,True,True,0.0
+gpt-oss-20b,ont_3_sport_test_113,National Rugby League,competition class,Telstra Premiership,False,False,False,1.0
+gpt-oss-20b,ont_3_sport_test_2,Greg Rutherford,occupation,athlete,True,False,True,0.333
+gpt-oss-20b,ont_3_sport_test_2,Greg Rutherford,sport,track and field,True,False,True,0.333
+gpt-oss-20b,ont_3_sport_test_2,Greg Rutherford,sport,long jump,True,False,True,0.333
+gpt-oss-20b,ont_3_sport_test_2,Greg Rutherford,country of origin,United Kingdom,True,False,True,0.333
+gpt-oss-20b,ont_7_space_test_137,Christopher Cassidy,astronaut mission,Space Shuttle mission STS-127,True,True,True,0.0
+gpt-oss-20b,ont_7_space_test_137,Christopher Cassidy,astronaut mission,Expedition 35/36,True,True,True,0.0
+gpt-oss-20b,ont_1_movie_test_455,film,filming location,Israel,True,True,True,0.0
+gpt-oss-20b,ont_8_politics_test_170,National Fascist Party,political ideology,Italian Fascism,False,False,False,1.0
+gpt-oss-20b,ont_9_nature_test_354,Olinia,parent taxon,Penaeaceae,True,True,True,0.0
+gpt-oss-20b,ont_9_nature_test_354,Rhynchocalyx,parent taxon,Penaeaceae,True,True,True,0.0
+gpt-oss-20b,ont_9_nature_test_354,Oliniaceae,taxon synonym,Penaeaceae,False,False,False,1.0
+gpt-oss-20b,ont_9_nature_test_354,Rhynchocalycaceae,taxon synonym,Penaeaceae,False,False,False,1.0
+gpt-oss-20b,ont_10_culture_test_53,Frank Merrick,languages spoken,Esperanto,True,True,True,0.0
+gpt-oss-20b,ont_4_book_test_205,The Genevan Psalter,language of work or name,French,True,True,True,0.0
+gpt-oss-20b,ont_4_book_test_205,The Genevan Psalter,editor,John Calvin,False,False,False,1.0
+gpt-oss-20b,ont_4_book_test_205,The Genevan Psalter,place of publication,Geneva,True,True,True,0.0
+gpt-oss-20b,ont_4_book_test_205,The Genevan Psalter,publication date,sixteenth century,True,True,True,0.0
+gpt-oss-20b,ont_4_book_test_205,The Genevan Psalter,genre,psalter,True,True,True,0.0
+gpt-oss-20b,ont_8_politics_test_41,Lennart Meri,head of state,Estonia,True,True,True,0.0
+gpt-oss-20b,ont_8_politics_test_41,Lennart Meri,position held,President of Estonia,False,True,True,0.333
+gpt-oss-20b,ont_9_nature_test_306,Urubamba River,tributary,Ucayali River,True,True,True,0.0
+gpt-oss-20b,ont_9_nature_test_306,Tambo River,tributary,Ucayali River,True,True,True,0.0
+gpt-oss-20b,ont_9_nature_test_306,Urubamba River,mouth of the watercourse,Ucayali River,True,False,False,0.667
+gpt-oss-20b,ont_9_nature_test_306,Tambo River,mouth of the watercourse,Ucayali River,True,False,False,0.667
+gpt-oss-20b,ont_1_movie_test_4,Spirited Away,director,Hayao Miyazaki,True,True,True,0.0
+gpt-oss-20b,ont_1_movie_test_4,Spirited Away,screenwriter,Hayao Miyazaki,True,True,True,0.0
+gpt-oss-20b,ont_1_movie_test_4,Spirited Away,production company,Studio Ghibli,True,True,True,0.0
+gpt-oss-20b,ont_1_movie_test_4,Spirited Away,production company,Tokuma Shoten,True,True,True,0.0
+gpt-oss-20b,ont_1_movie_test_4,Spirited Away,production company,Nippon Television Network,True,True,True,0.0
+gpt-oss-20b,ont_1_movie_test_4,Spirited Away,production company,Dentsu,True,True,True,0.0
+gpt-oss-20b,ont_1_movie_test_4,Spirited Away,production company,Buena Vista Home Entertainment,True,True,True,0.0
+gpt-oss-20b,ont_1_movie_test_4,Spirited Away,production company,Tohokushinsha Film,True,True,True,0.0
+gpt-oss-20b,ont_1_movie_test_4,Spirited Away,production company,Mitsubishi,True,True,True,0.0
+gpt-oss-20b,ont_1_movie_test_4,Spirited Away,country of origin,Japan,True,True,True,0.0
+gpt-oss-20b,ont_1_movie_test_4,Spirited Away,genre,animated fantasy film,True,True,True,0.0
+gpt-oss-20b,ont_1_movie_test_4,Spirited Away,publication date,2001,True,True,True,0.0
+gpt-oss-20b,ont_7_space_test_118,NGC 6120,constellation,Corona Borealis,True,True,True,0.0
