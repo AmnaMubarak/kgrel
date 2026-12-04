@@ -74,3 +74,9 @@ data/phase4_run*.log
 
 # Phase 4 paraphrase variants ARE a research artifact (unignore)
 !data/sample/paraphrase_variants.jsonl
+
+# Phase 2 pilot outputs (small, reproducible artifacts)
+!data/results/pilot_per_triple.csv
+!data/results/pilot_report.md
+!data/results/pilot_summary.json
+!data/runs/*/pilot.jsonl

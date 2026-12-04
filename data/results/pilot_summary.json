@@ -1,0 +1,24 @@
+{
+  "gpt-oss-20b": {
+    "n_sentences": 40,
+    "n_triples": 73,
+    "parser_recovery": 0.95,
+    "n_format_fail": 2,
+    "prf1_canonical": {
+      "P": 0.205,
+      "R": 0.268,
+      "F1": 0.233
+    }
+  },
+  "qwen3-27b": {
+    "n_sentences": 40,
+    "n_triples": 50,
+    "parser_recovery": 1.0,
+    "n_format_fail": 0,
+    "prf1_canonical": {
+      "P": 0.3,
+      "R": 0.268,
+      "F1": 0.283
+    }
+  }
+}
